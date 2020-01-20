@@ -6,7 +6,9 @@ How to run the code?
 
 * we used Intellij Workspace to develop the program.
 * to run the game it is necessary to have the server(a jar file).
+
 to test the progrem, I use pom.xml file to store all the libery import:
+
 * gson
 * junit
 * maven compile
