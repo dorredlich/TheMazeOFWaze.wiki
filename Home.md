@@ -14,5 +14,6 @@ to test the progrem, I use pom.xml file to store all the libery import:
 * maven compile
 
 I put a jar that compile with a java version 13.0.1 and it will not complie with the version 1.8
+for compile the jar file on intellij, just need to right click on the mouse and then press the add lo libary.
 
 hope you will enjoy!
